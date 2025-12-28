@@ -1,0 +1,182 @@
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Image Styles */
+img {
+    max-width: 100%;   /* Prevent image from overflowing container */
+    height: auto;      /* Keep aspect ratio */
+    display: block;    /* Remove inline spacing */
+    margin: 0 auto;    /* Center images */
+    border-radius: 8px; /* Optional: rounded corners */
+}
+
+/* Specific profile/signature images (if needed) */
+.profile-img, .signature-img {
+    width: 150px;      /* Adjust width as needed */
+    height: auto;
+    object-fit: cover; /* Ensure image fills box proportionally */
+}
+
+/* Faculty Info Header */
+.faculty-info {
+    text-align: center; /* Center everything */
+    margin-bottom: 30px;
+}
+
+.faculty-info p {
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+.faculty-info img {
+    border-radius: 10px;
+    border: 2px solid #40739e;
+    margin-top: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#logoutbtn {
+    position: fixed;      
+    top: 20px;             
+    right: 20px;           
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #e84118;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;         
+    transition: background-color 0.3s;
+}
+
+/* Headings */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background-color: #3498db;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Button Styles */
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Modal Box */
+#modalBox {
+    background-color: #fff;
+    margin: 5% auto; /* Center vertically */
+    border-radius: 10px;
+    width: 300px;
+    max-width: 90%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+/* Modal Header */
+#modalBox h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #2980b9;
+}
+
+/* Modal Input Fields */
+#modalBox input[type="text"],
+#modalBox input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Modal Buttons */
+#buttons{
+    display: flex;
+}
+
+#modalBox button {
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#modalBox button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    margin-right: 4%;
+}
+
+#modalBox button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+#modalBox button#closeModal {
+    background-color: #e74c3c;
+    color: white;
+}
+
+#modalBox button#closeModal:hover {
+    background-color: #c0392b;
+}

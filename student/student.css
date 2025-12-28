@@ -1,0 +1,132 @@
+/* student.css */
+
+/* General page styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 20px;
+    color: #2f3640;
+}
+
+h1 {
+    text-align: center;
+    color: #40739e;
+    margin-bottom: 30px;
+}
+
+/* Student info section */
+div > p {
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+div img {
+    border-radius: 10px;
+    border: 2px solid #40739e;
+    margin-top: 10px;
+}
+
+/* Student info section */
+.student-info {
+    text-align: center; /* Center everything */
+    margin-bottom: 30px;
+}
+
+.student-info p {
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+.student-info img {
+    border-radius: 10px;
+    border: 2px solid #40739e;
+    margin-top: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+#logoutbtn {
+    position: fixed;      
+    top: 20px;             
+    right: 20px;           
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #e84118;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;         
+    transition: background-color 0.3s;
+}
+
+#logoutbtn:hover {
+    background-color: #c23616;
+}
+
+
+#logoutbtn:hover {
+    background-color: #c23616;
+}
+
+/* Form container */
+form {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th, table td {
+    border: 1px solid #dcdde1;
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background-color: #40739e;
+    color: white;
+    font-weight: 600;
+}
+
+table tr:nth-child(even) {
+    background-color: #f1f2f6;
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+/* Enroll button styling */
+input[type="submit"] {
+    display: block;
+    width: 150px;
+    margin: 0 auto;
+    padding: 12px;
+    font-size: 1em;
+    color: #fff;
+    background-color: #40739e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #273c75;
+}
